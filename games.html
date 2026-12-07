@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Tech Quiz – Torque & Tomorrow</title>
+<meta name="description" content="How well do you know F1 and future car tech? Take the free 10-question Torque &amp; Tomorrow quiz.">
+<meta name="theme-color" content="#0a0a0c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Torque &amp; Tomorrow">
+<meta property="og:title" content="Car Tech Quiz – Torque &amp; Tomorrow">
+<meta property="og:description" content="How well do you know F1 and future car tech? Take the free 10-question Torque &amp; Tomorrow quiz.">
+<meta property="og:url" content="https://torqueandtomorrow.github.io/games.html">
+<meta property="og:image" content="https://torqueandtomorrow.github.io/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Saira:ital,wdth,wght@0,100..125,500..800;1,100..125,500..800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/logo-mark.png" alt="" width="42" height="42"><span>Torque <b>&amp;</b> Tomorrow</span></a>
+    <nav aria-label="Main">
+    <ul class="nav" id="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="games.html" aria-current="page">Games</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="links.html">Links</a></li>
+    </ul>
+    </nav>
+    <a class="btn btn-red" href="https://www.youtube.com/@TorqueAndTomorrow?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.1V8.9l5.4 3.1-5.4 3.1Z"/></svg><span>Subscribe</span></a>
+    <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <p class="sub" style="margin:0 0 12px">Games</p>
+    <h1 class="chrome">Car Tech Quiz</h1>
+    <p class="lede">10 questions on F1, EVs and future cars. Every answer comes from one of our videos.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="qz" id="quiz">
+      <div class="qz-screen" id="qz-intro">
+        <img class="qz-logo" src="assets/img/logo-mark.png" alt="" width="88" height="88">
+        <h2 tabindex="-1">Think you know cars?</h2>
+        <p>Answer 10 quick questions and find out if you're a Learner Driver or a Pit Wall Genius. Free, no sign-up.</p>
+        <button class="btn btn-red qz-big" id="qz-start" type="button">Start the quiz</button>
+        <p class="qz-small" id="qz-start-best"></p>
+      </div>
+      <div class="qz-screen" id="qz-play" hidden>
+        <div class="qz-top"><span id="qz-num"></span><span id="qz-score"></span></div>
+        <div class="qz-track"><div id="qz-bar"></div></div>
+        <h2 id="qz-q" tabindex="-1"></h2>
+        <div class="qz-opts" id="qz-opts"></div>
+        <div class="qz-feedback" id="qz-feedback" hidden aria-live="polite">
+          <p><strong id="qz-verdict"></strong> <span id="qz-why"></span></p>
+          <div class="qz-row">
+            <button class="btn btn-red" id="qz-next" type="button">Next question</button>
+            <a class="btn" id="qz-watch" target="_blank" rel="noopener">Watch the Short ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="qz-screen" id="qz-end" hidden>
+        <div class="qz-track"><div style="width:100%"></div></div>
+        <p class="sub" style="margin:24px 0 4px">Your score</p>
+        <p class="qz-final chrome" id="qz-final"></p>
+        <h2 id="qz-rank" tabindex="-1"></h2>
+        <p id="qz-msg"></p>
+        <p class="qz-small" id="qz-best"></p>
+        <div class="qz-row qz-center">
+          <button class="btn btn-red" id="qz-again" type="button">Play again</button>
+          <button class="btn" id="qz-share" type="button" hidden>Share my score</button>
+          <a class="btn" id="qz-wa" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn" id="qz-fb" target="_blank" rel="noopener">Facebook</a>
+        </div>
+        <p class="qz-small" style="margin-top:28px"><a href="videos.html">Watch all our videos →</a></p>
+      </div>
+    </div>
+    <p class="qz-note">More games are on the way. Your best score is saved only on this device.</p>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/logo-mark.png" alt="" width="34" height="34"><span>Torque <b>&amp;</b> Tomorrow</span></a>
+    <nav aria-label="Footer">
+      <a href="videos.html">Videos</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="https://www.youtube.com/@TorqueAndTomorrow" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.facebook.com/torqueandtomorrow/" target="_blank" rel="noopener">Facebook</a>
+    </nav>
+    <p style="margin:0">© <span data-year>2026</span> Torque &amp; Tomorrow</p>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/quiz.js"></script>
+</body>
+</html>
