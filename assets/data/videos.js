@@ -1,13 +1,16 @@
-/* Torque & Tomorrow video list.
-   Newest first. type: "video" or "short".
-   This file is rewritten automatically by .github/workflows/update-videos.yml
-   (it reads the channel's public YouTube feed). You can also edit it by hand. */
+/* Torque & Tomorrow video list. Newest first. type: "video" or "short".
+   Updated automatically by .github/workflows/update-videos.yml. You can also edit it by hand. */
 window.TT_VIDEOS = [
-  { "id": "DUHeR7o1dR4", "title": "Steer-by-wire in 30 seconds", "type": "short" },
-  { "id": "UsyZuFkiyIg", "title": "Why EVs Only Need ONE Gear", "type": "video" },
-  { "id": "LiogLbYlIco", "title": "Car Buttons Are Coming Back", "type": "video" },
-  { "id": "GjB8MjvxRvw", "title": "Each F1 Cylinder Is Smaller Than a Soda Can", "type": "video" },
-  { "id": "Vyf4uzmKNTc", "title": "750 Explosions Every Second, Inside an F1 Engine", "type": "video" },
-  { "id": "ZtakEGKcjkY", "title": "5 Car Technologies That Could Disappear by 2035", "type": "video" },
-  { "id": "itGAlA3FTHI", "title": "The Future of Automotive Engineering Starts Here", "type": "video" }
+  {"id": "DUHeR7o1dR4", "title": "This Car Has NO Steering Column 🤯 Steer-by-Wire Explained #cartech", "type": "short", "published": "2026-12-06"},
+  {"id": "GjB8MjvxRvw", "title": "Each F1 Cylinder Is Smaller Than a Soda Can 🥤 #F1", "type": "short", "published": "2026-12-05"},
+  {"id": "Vyf4uzmKNTc", "title": "750 Explosions Every Second 🔥 Inside an F1 Engine #F1", "type": "short", "published": "2026-12-05"},
+  {"id": "uaRMk3Ov0Lc", "title": "An F1 Battery Lasts Just 11 Seconds?! 🔋 #F1 #Formula1", "type": "short", "published": "2026-12-05"},
+  {"id": "iYGWt6mT5ZQ", "title": "How an F1 Car Makes 1,000 HP from Just 1.6 Litres (2026 Engine Explained)", "type": "video", "published": "2026-12-05"},
+  {"id": "LiogLbYlIco", "title": "Car Buttons Are Coming Back 🚗 #cartech #euroncap", "type": "short", "published": "2026-12-05"},
+  {"id": "6iYxHQz4POo", "title": "Your Next Car Has No Key? 🔑 #cartech #futurecars", "type": "short", "published": "2026-12-05"},
+  {"id": "UsyZuFkiyIg", "title": "Why EVs Only Need ONE Gear ⚡ #ev #cartech", "type": "short", "published": "2026-12-05"},
+  {"id": "YP2wD27BHas", "title": "Why F1 Drivers Lose Up to 4 KGs in a Single Race", "type": "short", "published": "2026-12-04"},
+  {"id": "SjFrJmpMICo", "title": "This Supercar Doesn't Exist… Yet #cartech #automotiveengineering #cars2035", "type": "short", "published": "2026-12-04"},
+  {"id": "ZtakEGKcjkY", "title": "5 Car Technologies That Could Disappear by 2035", "type": "video", "published": "2026-12-04"},
+  {"id": "itGAlA3FTHI", "title": "The Future of Automotive Engineering Starts Here | Torque & Tomorrow", "type": "video", "published": "2026-12-04"}
 ];
