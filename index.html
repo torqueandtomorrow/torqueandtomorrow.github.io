@@ -19,6 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Saira:ital,wdth,wght@0,100..125,500..800;1,100..125,500..800&amp;display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/articles.css">
 </head>
 <body>
 <header class="top">
@@ -27,6 +28,7 @@
     <nav aria-label="Main">
     <ul class="nav" id="nav">
       <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="articles.html">Articles</a></li>
       <li><a href="videos.html">Videos</a></li>
       <li><a href="games.html">Games</a></li>
       <li><a href="about.html">About</a></li>
@@ -61,26 +63,48 @@
   </div>
 </section>
 
-<section class="band" aria-labelledby="shorts-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><h2 id="shorts-h">Latest Shorts</h2><p>New Shorts every couple of days.</p></div>
-      <div class="rail-nav" data-rail="shorts-rail">
-        <button type="button" data-prev aria-label="Previous Shorts">←</button>
-        <button type="button" data-next aria-label="Next Shorts">→</button>
+<section class="band" aria-labelledby="articles-h">
+  <div class="wrap mag">
+    <div class="mag-main">
+      <div class="sec-head">
+        <div><h2 id="articles-h">Latest articles</h2><p>The engineering behind the headlines, explained simply.</p></div>
+        <a class="more" href="articles.html">All articles</a>
+      </div>
+      <div class="arts">
+<a class="art feature" href="articles/euro-ncap-cheap-cars-crash-test.html">
+  <div class="art-img"><img src="https://upload.wikimedia.org/wikipedia/commons/9/99/IIHS_Hyundai_Tucson_crash_test.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="art-body"><span class="art-tag">Safety</span><h3>Cheap cars, big safety gap: what Euro NCAP’s crash tests found</h3><p>Euro NCAP crash-tested 16 small, affordable cars. Most did reasonably well, but the gap between the best and the worst was huge.</p><span class="art-meta">8 Dec 2026 · 4 min read</span></div>
+</a>
+<a class="art" href="articles/sulfur-batteries-cheaper-lighter-evs.html">
+  <div class="art-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Sulfur-sample.jpg/1280px-Sulfur-sample.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="art-body"><span class="art-tag">Battery tech</span><h3>Sulfur batteries: could a cheap yellow element make EVs lighter and cheaper?</h3><p>Stanford and SLAC researchers built a solid-state lithium-sulfur cell that gets far more out of its sulfur. There’s one big catch.</p><span class="art-meta">8 Dec 2026 · 4 min read</span></div>
+</a>
+<a class="art" href="articles/f1-1000-hp-from-1-6-litres.html">
+  <div class="art-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/2016_Mercedes_PU106_Hybrid_Power_Unit_%2849255122157%29.jpg/1280px-2016_Mercedes_PU106_Hybrid_Power_Unit_%2849255122157%29.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="art-body"><span class="art-tag">F1 tech</span><h3>How an F1 car makes 1,000 hp from just 1.6 litres</h3><p>Formula 1’s 2026 power unit splits its punch between a small turbo V6 and a big electric motor. Here’s how the numbers add up.</p><span class="art-meta">8 Dec 2026 · 4 min read</span></div>
+</a>
+<a class="art" href="articles/f1-macarena-rear-wing.html">
+  <div class="art-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Ferrari_SF-26.jpg/1280px-Ferrari_SF-26.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="art-body"><span class="art-tag">F1 tech</span><h3>The “Macarena” wing: why F1’s flipping rear wings are here to stay</h3><p>In 2026, some F1 teams built rear wings whose top flap flips upside down on the straights. The FIA is keeping them for 2027, with one new limit.</p><span class="art-meta">8 Dec 2026 · 3 min read</span></div>
+</a>
+<a class="art" href="articles/why-evs-only-need-one-gear.html">
+  <div class="art-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Aisin_Xin1_Electric_Drive_Unit.jpg/1280px-Aisin_Xin1_Electric_Drive_Unit.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="art-body"><span class="art-tag">EV tech</span><h3>Why most electric cars only need one gear</h3><p>Petrol cars juggle six, eight or even ten gears. Most EVs get by with one. The reason is in how an electric motor delivers its pull.</p><span class="art-meta">8 Dec 2026 · 4 min read</span></div>
+</a>
+<a class="art" href="articles/us-delays-automatic-emergency-braking.html">
+  <div class="art-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Collision_Warning_Brake_Support.jpg/1280px-Collision_Warning_Brake_Support.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="art-body"><span class="art-tag">Safety tech</span><h3>Why the US just pushed back mandatory automatic emergency braking</h3><p>Automatic emergency braking was due to become mandatory on new US cars in 2029. Regulators now want until 2031. Here’s why.</p><span class="art-meta">8 Dec 2026 · 3 min read</span></div>
+</a>
       </div>
     </div>
-    <div class="rail" id="shorts-rail" tabindex="0" aria-label="Latest Shorts" data-list="short" data-limit="10" data-more-shorts></div>
-  </div>
-</section>
-
-<section class="band" style="padding-top:0" aria-labelledby="videos-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><h2 id="videos-h">Latest videos</h2></div>
-      <a class="more" href="videos.html">All videos</a>
-    </div>
-    <div class="grid" data-list="video" data-limit="6" data-skip-intro></div>
+    <aside class="mag-side" aria-label="Videos">
+    <h2 class="side-h">Latest Shorts</h2>
+    <div class="side-shorts" data-list="short" data-limit="4"></div>
+    <a class="more" href="https://www.youtube.com/@TorqueAndTomorrow/shorts" target="_blank" rel="noopener">More Shorts on YouTube</a>
+    <h2 class="side-h">Latest videos</h2>
+    <div class="side-videos" data-list="video" data-limit="3" data-skip-intro></div>
+    <a class="more" href="videos.html">All videos</a>
+    </aside>
   </div>
 </section>
 
@@ -101,6 +125,7 @@
   <div class="wrap">
     <a class="brand" href="index.html"><img src="assets/img/logo-mark.png" alt="" width="34" height="34"><span>Torque <b>&amp;</b> Tomorrow</span></a>
     <nav aria-label="Footer">
+      <a href="articles.html">Articles</a>
       <a href="videos.html">Videos</a>
       <a href="games.html">Games</a>
       <a href="about.html">About</a>
