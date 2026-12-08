@@ -1,0 +1,101 @@
+/* Torque & Tomorrow — articles and magazine home layout.
+   Loaded after style.css on the home page, articles.html and every article page. */
+
+/* ---------- home: articles main, videos side ---------- */
+.mag{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start}
+@media (max-width:980px){.mag{grid-template-columns:minmax(0,1fr)}}
+.mag-side{display:flex;flex-direction:column;gap:14px;position:sticky;top:88px}
+@media (max-width:980px){.mag-side{position:static}}
+.side-h{font-size:22px;margin:8px 0 2px}
+.side-shorts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.side-shorts .card.short h3{font-size:14px;line-height:1.3}
+.side-shorts .card .meta{padding:10px 10px 12px;gap:6px}
+.side-shorts .card .meta a{font-size:12px}
+.side-videos{display:grid;grid-template-columns:1fr;gap:12px}
+.side-videos .card h3{font-size:15px}
+.side-videos .card .meta{padding:10px 12px 12px}
+@media (max-width:980px) and (min-width:560px){
+  .side-shorts{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .side-videos{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.mag-side .more{padding:6px 0 14px}
+
+/* ---------- article cards ---------- */
+.arts{display:grid;gap:18px}
+.art{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px;align-items:center;padding:12px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
+.art:hover{border-color:#4a1a1f;transform:translateY(-2px)}
+.art-img{aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:url(../img/gear-texture.jpg) center/cover,#111}
+.art-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.art:hover .art-img img{transform:scale(1.04)}
+.art-body{display:flex;flex-direction:column;gap:8px;padding-right:6px}
+.art-body h3{font-size:clamp(19px,2vw,22px);line-height:1.2}
+.art-body p{margin:0;color:var(--muted);font-size:16px;line-height:1.5}
+.art-meta{font-size:14px;color:var(--muted)}
+.art-tag{align-self:flex-start;font:700 12px/1 var(--head);padding:5px 8px;border-radius:6px;background:var(--red-deep);color:#ffd9dc}
+.art.feature{grid-template-columns:1fr;padding:0;overflow:hidden}
+.art.feature .art-img{border-radius:0;aspect-ratio:16/8}
+.art.feature .art-body{padding:4px 22px 22px}
+.art.feature h3{font-size:clamp(24px,3vw,34px);line-height:1.1}
+.art.feature p{font-size:17px}
+@media (max-width:640px){
+  .art{grid-template-columns:1fr;padding:0;overflow:hidden}
+  .art-img{border-radius:0}
+  .art-body{padding:2px 16px 18px}
+}
+
+/* ---------- article page ---------- */
+.art-head .art-tag{margin-bottom:14px;display:inline-block}
+.art-head h1{max-width:22ch}
+.art-head .art-meta{display:block;margin-top:14px}
+.art-layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;align-items:start}
+@media (max-width:980px){.art-layout{grid-template-columns:minmax(0,1fr)}}
+.art-prose{max-width:70ch}
+.art-prose h2{font-size:clamp(23px,2.4vw,28px);margin:34px 0 12px}
+.art-prose p,.art-prose li{color:#cfd2d8}
+.art-prose p{margin:0 0 1.05em}
+.art-prose ul{padding-left:1.2em;margin:0 0 1.1em}
+.art-prose li{margin-bottom:.6em}
+.art-prose strong{color:var(--ink)}
+.art-prose .big{font-size:clamp(19px,1.8vw,21px);color:var(--ink);line-height:1.55}
+.art-video{margin:0 0 30px}
+.art-video .card{max-width:100%}
+.art-video .card.short{max-width:300px}
+.art-figure{margin:0 0 30px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.art-figure img{width:100%}
+.art-figure figcaption{padding:10px 14px;font-size:14px;color:var(--muted);background:var(--panel)}
+.sources{margin-top:40px;padding:20px 22px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
+.sources h2{font-size:20px;margin:0 0 10px}
+.sources ol{margin:0;padding-left:1.2em}
+.sources li{font-size:15px;margin-bottom:6px;color:var(--muted)}
+.sources a{color:var(--ink);text-underline-offset:3px;overflow-wrap:anywhere}
+.art-side{display:flex;flex-direction:column;gap:14px;position:sticky;top:88px}
+@media (max-width:980px){.art-side{position:static}}
+.art-side .side-videos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.art-side .side-videos .card h3{font-size:14px;line-height:1.3}
+.art-side .side-videos .card .meta{padding:10px 10px 12px;gap:6px}
+.art-side .side-videos .card .meta a{font-size:12px}
+@media (max-width:980px) and (min-width:560px){.art-side .side-videos{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.read-next{display:grid;gap:10px}
+.read-next a{display:block;padding:12px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);text-decoration:none;font:600 16px/1.3 var(--head);font-stretch:105%}
+.read-next a:hover{border-color:var(--red)}
+.read-next span{display:block;font:400 13px/1.4 var(--body);color:var(--muted);margin-top:4px}
+.back{display:inline-block;margin-top:28px}
+
+/* photo credits, score table */
+.art-hero img{aspect-ratio:16/9;object-fit:cover}
+.credit{display:block;margin-top:4px;font-size:13px}
+.credit a{color:var(--muted);text-underline-offset:3px}
+.credit a:hover{color:var(--ink)}
+.art-side .watch{grid-template-columns:1fr}
+.art-side .watch .card.short{max-width:220px}
+.scroll{overflow-x:auto}
+table.score{width:100%;border-collapse:collapse;margin:6px 0 8px;font-size:16px}
+table.score th,table.score td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+table.score th{font:700 14px/1 var(--head);color:var(--muted)}
+table.score td:nth-child(2){text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+table.score th:nth-child(2){text-align:right}
+table.score .good{color:#7fd49a}
+table.score .weak{color:#f0b35a}
+table.score .poor{color:#ff6b74;font-weight:600}
+.art-prose .note{font-size:14px;color:var(--muted)}
+@media (max-width:600px){table.score{font-size:14px}table.score th,table.score td{padding:8px 6px}}
