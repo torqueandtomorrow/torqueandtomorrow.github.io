@@ -1,6 +1,7 @@
 /* Torque & Tomorrow video list. Newest first. type: "video" or "short".
    Updated automatically by .github/workflows/update-videos.yml. You can also edit it by hand. */
 window.TT_VIDEOS = [
+  {"id": "_UpK3bl2LZA", "title": "Sulfur Batteries: Cheaper EVs Coming? #ev #battery", "type": "short", "published": "2026-12-07"},
   {"id": "DUHeR7o1dR4", "title": "This Car Has NO Steering Column 🤯 Steer-by-Wire Explained #cartech", "type": "short", "published": "2026-12-06"},
   {"id": "GjB8MjvxRvw", "title": "Each F1 Cylinder Is Smaller Than a Soda Can 🥤 #F1", "type": "short", "published": "2026-12-05"},
   {"id": "Vyf4uzmKNTc", "title": "750 Explosions Every Second 🔥 Inside an F1 Engine #F1", "type": "short", "published": "2026-12-05"},
