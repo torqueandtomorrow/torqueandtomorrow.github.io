@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No shaft to the wheels: how steer-by-wire cars steer – Torque & Tomorrow</title>
+<meta name="description" content="In a few new cars, nothing solid links the steering wheel to the road wheels any more. Here’s how that works, and why it’s allowed.">
+<meta name="theme-color" content="#0a0a0c">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Torque &amp; Tomorrow">
+<meta property="og:title" content="No shaft to the wheels: how steer-by-wire cars steer – Torque & Tomorrow">
+<meta property="og:description" content="In a few new cars, nothing solid links the steering wheel to the road wheels any more. Here’s how that works, and why it’s allowed.">
+<meta property="og:url" content="https://torqueandtomorrow.github.io/articles/steer-by-wire-explained.html">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/2025_Lexus_RZ500e_Premium_AWD_%28Steer-by-wire%29.jpg/1280px-2025_Lexus_RZ500e_Premium_AWD_%28Steer-by-wire%29.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Saira:ital,wdth,wght@0,100..125,500..800;1,100..125,500..800&amp;display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/articles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/img/logo-mark.png" alt="" width="42" height="42"><span>Torque <b>&amp;</b> Tomorrow</span></a>
+    <nav aria-label="Main">
+    <ul class="nav" id="nav">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../articles.html">Articles</a></li>
+      <li><a href="../videos.html">Videos</a></li>
+      <li><a href="../games.html">Games</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../links.html">Links</a></li>
+    </ul>
+    </nav>
+    <a class="btn btn-red" href="https://www.youtube.com/@TorqueAndTomorrow?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.1V8.9l5.4 3.1-5.4 3.1Z"/></svg><span>Subscribe</span></a>
+    <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<main><section class="page-head art-head">
+  <div class="wrap">
+    <span class="art-tag">Car tech</span>
+    <h1 class="chrome">No shaft to the wheels: how steer-by-wire cars steer</h1>
+    <p class="lede">In a few new cars, nothing solid links the steering wheel to the road wheels any more. Here’s how that works, and why it’s allowed.</p>
+    <span class="art-meta">By Torque &amp; Tomorrow · 12 Dec 2026 · 3 min read</span>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap art-layout">
+    <article class="art-prose">
+      <figure class="art-figure art-hero"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/2025_Lexus_RZ500e_Premium_AWD_%28Steer-by-wire%29.jpg/1280px-2025_Lexus_RZ500e_Premium_AWD_%28Steer-by-wire%29.jpg" alt="A silver and black Lexus RZ electric SUV on display at a motor show" referrerpolicy="no-referrer"><figcaption>The Lexus RZ is one of the newest cars offered with steer-by-wire. This 2025 RZ 500e was on show in Thailand. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:2025_Lexus_RZ500e_Premium_AWD_(Steer-by-wire).jpg" target="_blank" rel="noopener">Chanokchon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener license">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption></figure>
+
+      <div class="tldr"><span class="label">TL;DR</span><ul>
+        <li>Steer-by-wire cars have no steering shaft: sensors read the wheel and electric motors turn the tyres.</li>
+        <li>Tesla, Lexus and Nio already sell them and Mercedes is adding it to the EQS, with doubled-up motors, sensors and signal paths as backup.</li>
+        <li>The big win is a steering ratio that changes with speed, so you barely move your hands.</li>
+      </ul></div>
+
+<p class="big">Turn the wheel in almost any car and a solid steel shaft turns with it, all the way down to the front tyres. In a small but growing club of new cars, that shaft is gone. Your steering wheel is basically a very expensive joystick.</p>
+
+<h2>How normal steering works</h2>
+<p>In a typical car, the steering wheel sits on a column that runs down to a steering rack, a toothed bar that pushes the front wheels left or right. Power steering adds an electric or hydraulic helping hand, but the mechanical link is always there.</p>
+<p>That link is why your wheel shakes on a bumpy road, and why you need a few full turns to go from full left to full right.</p>
+
+<h2>What changes with steer-by-wire</h2>
+<p>Steer-by-wire cuts the column. Sensors measure how far and how fast you turn the wheel, a computer decides what that should mean, and electric motors on the rack move the tyres. A second motor behind the wheel pushes back, so you still feel the road.</p>
+<p>Lexus describes it this way for the new RZ: the actuator at the front axle senses road forces, filters out unwanted vibration and sends the useful bits back to your hands. Tesla’s Cybertruck manual is blunt about it: there is no mechanical connection between the steering wheel and the wheels.</p>
+<p>One weird side effect: in a Cybertruck you can turn the steering wheel with the truck switched off, and the tyres don’t move at all.</p>
+
+<div class="fact-box"><span class="big-num">170°</span><p>Lock-to-lock steering on the updated Mercedes EQS with steer-by-wire. A conventional car needs several full turns of the wheel to do the same.</p></div>
+
+<h2>Why bother?</h2>
+<p>Because the computer sets the steering ratio (how much the tyres turn for each degree of wheel), it can change on the fly. Lexus says its system uses a quick ratio at low speed, so junctions and parking take tiny inputs, and a slower one on the motorway for stability. Its turn angle can be set to about 200 degrees each way.</p>
+<p>That’s also why these cars can use a yoke, a squared-off wheel you never need to shuffle hand over hand. Deleting the shaft can cut weight and complexity too. And with no column passing road shocks up, Mercedes says jolts from rough surfaces are almost eliminated.</p>
+
+<h2>But what if the electronics fail?</h2>
+<p>This is the obvious question, and the answer is redundancy, the same idea used in fly-by-wire aircraft. Teardowns of the Cybertruck found two motors on its steering rack, and TechRadar reported triple-redundant sensors. Mercedes uses two separate signal paths, and if both fail the EQS can still stop safely using its rear-wheel steering and braking individual front wheels.</p>
+<p>The first car to steer this way, the Infiniti Q50 from 2013, didn’t trust the electronics fully: it kept a mechanical shaft as a backup. Today’s systems drop that safety net.</p>
+
+<h2>Is it even legal?</h2>
+<p>Yes. The UN steering rule used across Europe and many other markets, Regulation 79, has allowed systems without a mechanical link since 2003, as long as makers prove how they behave when parts fail. China removed its own mechanical-link requirement in a new standard that took effect on 1 July 2026, and it demands strict functional-safety levels.</p>
+<p>Nio’s ET9 luxury saloon was the first mass-produced car in China to go fully by-wire with no mechanical backup.</p>
+
+<h2>Why it matters to you</h2>
+<p>For now, steer-by-wire lives in expensive cars: the Cybertruck, the Lexus RZ 550e F Sport and, as an option, the updated Mercedes EQS. But Mercedes plans to bring it to the electric GLC next, and new tech usually trickles down to cheaper cars.</p>
+<p>If you get a test drive in one, give yourself time. Autocar’s reviewer found the low-speed steering felt twitchy at first. Try a few tight turns and a parking manoeuvre before you judge it, and check how natural the yoke feels in your hands.</p>
+
+<details class="quiz-q"><summary>Which was the first production car to use steer-by-wire for its main steering?</summary><p class="ans">The Infiniti Q50, launched in 2013, and it still kept a mechanical shaft as a backup in case the electronics failed. <a href="../games.html">Think you know your car tech? Try the full quiz</a></p></details>
+
+      <div class="sources">
+        <h2>Sources</h2>
+        <ol>
+<li><a href="https://media.lexus.co.uk/?p=81826" target="_blank" rel="noopener">Lexus UK: Lexus steer-by-wire: driving reinvented (16 Feb 2026)</a></li>
+<li><a href="https://www.autocar.co.uk/node/362002" target="_blank" rel="noopener">Autocar: Driven: New 2026 Mercedes EQS with radical steer-by-wire tech</a></li>
+<li><a href="https://www.tesla.com/OWNERSMANUAL/cybertruck/en_us/GUID-46420EE2-F6B0-4E95-88D5-E50CB3061101.html" target="_blank" rel="noopener">Tesla: Cybertruck Owner’s Manual, Steering Wheel</a></li>
+<li><a href="https://insideevs.com/news/717617/cybertruck-teardown-steering-by-wire/" target="_blank" rel="noopener">InsideEVs: Tesla Cybertruck teardown continues with a look at its steer-by-wire system (Apr 2024)</a></li>
+<li><a href="https://www.techradar.com/vehicle-tech/love-it-or-hate-it-the-cybertrucks-tech-is-a-game-changer" target="_blank" rel="noopener">TechRadar: Love it or hate it, the Cybertruck’s tech is a game changer (Dec 2023)</a></li>
+<li><a href="https://www.vehicle-certification-agency.gov.uk/blog/assessing-the-compliance-of-steer-by-wire-systems-for-individual-vehicle-approval" target="_blank" rel="noopener">UK Vehicle Certification Agency: Assessing the compliance of steer-by-wire systems (Feb 2025)</a></li>
+<li><a href="https://carnewschina.com/2025/12/03/china-removes-mechanical-steering-requirement-allows-full-steer-by-wire-systems/" target="_blank" rel="noopener">CarNewsChina: China removes mechanical steering requirement, allows full steer-by-wire (Dec 2025)</a></li>
+        </ol>
+      </div>
+      <a class="more back" href="../articles.html">All articles</a>
+    </article>
+    <aside class="art-side" aria-label="More">
+      <h2 class="side-h">Watch the video</h2>
+      <div class="side-videos watch" data-list="all" data-ids="DUHeR7o1dR4"></div>
+      <h2 class="side-h">Read next</h2>
+      <div class="read-next">
+<a href="china-ev-battery-60-minute-no-fire-rule.html">60 minutes, no fire: China’s tough new crash rule for EV batteries<span>EV safety · 4 min read</span></a>
+<a href="car-buttons-are-back.html">1.4 km for four simple tasks: why car buttons are back<span>Car tech · 5 min read</span></a>
+<a href="euro-ncap-cheap-cars-crash-test.html">Cheap cars, big safety gap: what Euro NCAP’s crash tests found<span>Safety · 4 min read</span></a>
+      </div>
+      <h2 class="side-h">Related videos</h2>
+      <div class="side-videos" data-list="all" data-ids="LiogLbYlIco,6iYxHQz4POo,ZtakEGKcjkY"></div>
+      <a class="more" href="../videos.html">All videos</a>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/img/logo-mark.png" alt="" width="34" height="34"><span>Torque <b>&amp;</b> Tomorrow</span></a>
+    <nav aria-label="Footer">
+      <a href="../articles.html">Articles</a>
+      <a href="../videos.html">Videos</a>
+      <a href="../games.html">Games</a>
+      <a href="../about.html">About</a>
+      <a href="https://www.youtube.com/@TorqueAndTomorrow" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.facebook.com/torqueandtomorrow/" target="_blank" rel="noopener">Facebook</a>
+    </nav>
+    <p style="margin:0">© <span data-year>2026</span> Torque &amp; Tomorrow</p>
+  </div>
+</footer>
+<script src="../assets/data/videos.js"></script>
+<script src="../assets/js/site.js"></script>
+<script data-goatcounter="https://gopikish.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
