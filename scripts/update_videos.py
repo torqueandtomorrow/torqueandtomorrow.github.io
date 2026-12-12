@@ -7,6 +7,7 @@ A video counts as a Short when youtube.com/shorts/<id> answers 200 instead of re
 import json
 import pathlib
 import re
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -41,9 +42,24 @@ def load_existing():
     return json.loads(m.group(1)) if m else []
 
 
+def fetch_feed(tries=4):
+    """YouTube's feed sometimes answers 5xx for a few minutes. Retry, then give up quietly."""
+    for n in range(1, tries + 1):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(FEED, headers=UA), timeout=30) as r:
+                return ET.fromstring(r.read())
+        except (urllib.error.URLError, TimeoutError, ET.ParseError) as e:
+            print(f"Feed attempt {n}/{tries} failed: {e}")
+            if n < tries:
+                time.sleep(30 * n)
+    return None
+
+
 def main():
-    with urllib.request.urlopen(urllib.request.Request(FEED, headers=UA), timeout=30) as r:
-        root = ET.fromstring(r.read())
+    root = fetch_feed()
+    if root is None:
+        print("::warning::YouTube feed unavailable; video list left unchanged. Next scheduled run will retry.")
+        return
     old = {v["id"]: v for v in load_existing()}
     fresh = []
     for e in root.findall("a:entry", NS):
